@@ -9,3 +9,17 @@ The system is divided into four independent services: Cart, Auth, Order, and Foo
 Each service is deployed separately, making it easy to scale individually as needed.
 
 I have integrated an AutoScaler for the pods, which automatically adjusts the number of running instances based on traffic load and CPU usage.
+
+<h1>Request</h1>
+
+To deploy this system, please refer to the PDF file provided. Since this is a microservice-based application running on Amazon EKS, you will need to prepare a suitable environment:
+
+Set up an EKS cluster to host the microservices.
+
+Use Helm to install and configure the following components:
+
+AWS Load Balancer Controller (ALB)
+
+External DNS
+
+Cluster Autoscaler (CA) for dynamic scaling of worker nodes.
