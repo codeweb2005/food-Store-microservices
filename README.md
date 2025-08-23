@@ -1,6 +1,6 @@
 # Architecture
 
-<img src="https://github.com/user-attachments/assets/5e28812b-f18f-44d9-99e1-5c8cc74ca51f" alt="Microservice Architecture" height="300" />
+<img width="1198" height="657" alt="image" src="https://github.com/user-attachments/assets/abe37018-c00e-4969-a3c9-a0802597d878" />
 
 This is a **food store system** implemented using a **microservice architecture**. Microservices are chosen for their **scalability** and **flexibility**.
 
