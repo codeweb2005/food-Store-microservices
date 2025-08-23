@@ -27,6 +27,6 @@ Cluster Autoscaler (CA) for dynamic scaling of worker nodes.
 <h1>CICD</h1>
 To automate the deployment of both the Kubernetes manifests and the AWS infrastructure, please refer to the following links:
 
-Manifests: https://github.com/codeweb2005/backend-workflow
+Kubernetes Manifests: https://github.com/codeweb2005/Food-Store-Manifest
 
 AWS Infrastructure: https://github.com/codeweb2005/Food-Store-AWS
