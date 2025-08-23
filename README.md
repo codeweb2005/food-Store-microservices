@@ -35,3 +35,21 @@ To automate deployment of both **Kubernetes manifests** and **AWS infrastructure
 
 - **Kubernetes Manifests:** [Food-Store-Manifest](https://github.com/codeweb2005/Food-Store-Manifest)  
 - **AWS Infrastructure:** [Food-Store-AWS](https://github.com/codeweb2005/Food-Store-AWS)
+
+
+# Preview App
+
+## Add Food
+<img src="https://github.com/user-attachments/assets/e393d860-edb1-44c2-8ac1-e6b223f1f78d" alt="Add Food Screen" width="600" />
+<img src="https://github.com/user-attachments/assets/b9e38afc-4948-40c2-a337-8a2fcfe1827c" alt="Add Food Form" width="600" />
+
+## List Food
+<img src="https://github.com/user-attachments/assets/c680ca35-f5a4-4f32-b467-57292eba8f33" alt="List Food Screen" width="700" />
+
+## CheckOut
+<img src="https://github.com/user-attachments/assets/f10275c5-26dd-4732-8226-48a56e2a85e6" alt="Checkout Screen 1" width="700" />
+<img src="https://github.com/user-attachments/assets/8970f4c2-bf3d-478d-aa51-2cd7d238c5b3" alt="Checkout Screen 2" width="700" />
+<img src="https://github.com/user-attachments/assets/ac60ef8b-310f-423d-8621-4f60e23bc3a7" alt="Checkout Screen 3" width="700" />
+<img src="https://github.com/user-attachments/assets/5eb28260-6db2-4b8f-a1d3-f744626222ea" alt="Checkout Screen 4" width="700" />
+
+
