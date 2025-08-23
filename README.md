@@ -1,32 +1,37 @@
-<h1>Architecture</h1>
-<img  height="325" alt="image" src="https://github.com/user-attachments/assets/5e28812b-f18f-44d9-99e1-5c8cc74ca51f" />
+# Architecture
 
+<img src="https://github.com/user-attachments/assets/5e28812b-f18f-44d9-99e1-5c8cc74ca51f" alt="Microservice Architecture" height="300" />
 
-This is a food store system that I have implemented using a microservice architecture. I chose microservices because they allow for easy scalability and flexibility.
+This is a **food store system** implemented using a **microservice architecture**. Microservices are chosen for their **scalability** and **flexibility**.
 
-The system is divided into four independent services: Cart, Auth, Order, and Food.
+The system is divided into four independent services:
 
-Each service is deployed separately, making it easy to scale individually as needed.
+- **Cart**
+- **Auth**
+- **Order**
+- **Food**
 
-I have integrated an AutoScaler for the pods, which automatically adjusts the number of running instances based on traffic load and CPU usage.
+Each service is **deployed separately**, making it easy to scale individually.
 
-<h1>Request</h1>
+An **AutoScaler** is integrated for the pods, automatically adjusting the number of running instances based on **traffic load** and **CPU usage**.
 
-To deploy this system, please refer to the PDF file provided. Since this is a microservice-based application running on Amazon EKS, you will need to prepare a suitable environment:
+---
 
-Set up an EKS cluster to host the microservices.
+# Deployment Instructions
 
-Use Helm to install and configure the following components:
+To deploy this system, please refer to the **PDF guide** provided. Since this is a **microservice-based application** running on **Amazon EKS**, you need to prepare a suitable environment:
 
-AWS Load Balancer Controller (ALB)
+1. **Set up an EKS cluster** to host the microservices.
+2. **Use Helm** to install and configure the following components:
+   - **AWS Load Balancer Controller (ALB)**
+   - **External DNS**
+   - **Cluster Autoscaler (CA)** for dynamic scaling of worker nodes.
 
-External DNS
+---
 
-Cluster Autoscaler (CA) for dynamic scaling of worker nodes.
+# CI/CD
 
-<h1>CICD</h1>
-To automate the deployment of both the Kubernetes manifests and the AWS infrastructure, please refer to the following links:
+To automate deployment of both **Kubernetes manifests** and **AWS infrastructure**, please check these links:
 
-Kubernetes Manifests: https://github.com/codeweb2005/Food-Store-Manifest
-
-AWS Infrastructure: https://github.com/codeweb2005/Food-Store-AWS
+- **Kubernetes Manifests:** [Food-Store-Manifest](https://github.com/codeweb2005/Food-Store-Manifest)  
+- **AWS Infrastructure:** [Food-Store-AWS](https://github.com/codeweb2005/Food-Store-AWS)
